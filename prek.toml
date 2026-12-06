@@ -13,6 +13,7 @@ repo = "meta"
 hooks = [
   {
     id = "check-useless-excludes",
+    priority = 10,
     stages = ["pre-commit"]
   }
 ]
@@ -23,55 +24,68 @@ rev = "v6.0.0"
 hooks = [
   {
     id = "check-added-large-files",
+    priority = 10,
     stages = ["pre-commit"]
   },
   {
     id = "check-case-conflict",
+    priority = 10,
     stages = ["pre-commit"]
   },
   {
     id = "check-executables-have-shebangs",
+    priority = 10,
     stages = ["pre-commit"]
   },
   {
     id = "check-merge-conflict",
+    priority = 10,
     stages = ["pre-commit"]
   },
   {
     id = "check-shebang-scripts-are-executable",
+    priority = 10,
     stages = ["pre-commit"]
   },
   {
     id = "check-symlinks",
+    priority = 10,
     stages = ["pre-commit"]
   },
   {
     id = "check-json",
+    priority = 10,
     stages = ["pre-commit"]
   },
   {
     id = "check-toml",
+    priority = 10,
     stages = ["pre-commit"]
   },
   {
     id = "check-vcs-permalinks",
+    priority = 10,
     stages = ["pre-commit"]
   },
   {
     id = "check-yaml",
+    priority = 10,
     stages = ["pre-commit"]
   },
   {
     id = "end-of-file-fixer",
+    priority = 100,
     stages = ["pre-commit"]
   },
   {
     id = "file-contents-sorter",
+    priority = 110,
     files = { glob = "**/spelling_private_dict.txt" },
     stages = ["pre-commit"]
   },
   {
     id = "trailing-whitespace",
+    priority = 120,
     stages = ["pre-commit"]
   }
 ]
@@ -82,18 +96,22 @@ rev = "v1.10.0"
 hooks = [
   {
     id = "rst-directive-colons",
+    priority = 130,
     stages = ["pre-commit"]
   },
   {
     id = "rst-inline-touching-normal",
+    priority = 140,
     stages = ["pre-commit"]
   },
   {
     id = "text-unicode-replacement-char",
+    priority = 150,
     stages = ["pre-commit"]
   },
   {
     id = "rst-backticks",
+    priority = 160,
     stages = ["pre-commit"]
   }
 ]
@@ -103,6 +121,7 @@ repo = "local"
 hooks = [
   {
     id = "actionlint",
+    priority = 500,
     name = "actionlint",
     entry = "uv run --group=dev actionlint",
     language = "python",
@@ -113,6 +132,7 @@ hooks = [
   },
   {
     id = "pydocstringformatter",
+    priority = 170,
     name = "pydocstringformatter",
     entry = "uv run --group=dev pydocstringformatter",
     language = "python",
@@ -122,6 +142,7 @@ hooks = [
   },
   {
     id = "shellcheck",
+    priority = 500,
     name = "shellcheck",
     entry = "uv run --group=dev shellcheck --shell=bash",
     language = "python",
@@ -131,6 +152,7 @@ hooks = [
   },
   {
     id = "shellcheck-docs",
+    priority = 540,
     name = "shellcheck-docs",
     entry = 'uv run --group=dev doccmd --no-write-to-file --language=shell --language=console --command="shellcheck --shell=bash --exclude=SC2215"',
     language = "python",
@@ -143,6 +165,7 @@ hooks = [
   },
   {
     id = "shfmt",
+    priority = 180,
     name = "shfmt",
     entry = "uv run --group=dev shfmt --write --space-redirects --indent=4",
     language = "python",
@@ -152,6 +175,7 @@ hooks = [
   },
   {
     id = "shfmt-docs",
+    priority = 190,
     name = "shfmt-docs",
     entry = 'uv run --group=dev doccmd --language=shell --language=console --skip-marker=shfmt --no-pad-file --command="shfmt --write --space-redirects --indent=4"',
     language = "python",
@@ -164,6 +188,7 @@ hooks = [
   },
   {
     id = "mypy",
+    priority = 520,
     name = "mypy",
     stages = ["pre-push"],
     entry = "uv run --group=dev -m mypy",
@@ -177,6 +202,7 @@ hooks = [
   },
   {
     id = "mypy-docs",
+    priority = 540,
     name = "mypy-docs",
     stages = ["pre-push"],
     entry = 'uv run --group=dev doccmd --no-write-to-file --language=python --command="mypy"',
@@ -188,6 +214,7 @@ hooks = [
   },
   {
     id = "check-manifest",
+    priority = 520,
     name = "check-manifest",
     stages = ["pre-push"],
     entry = "uv run --group=dev -m check_manifest",
@@ -197,6 +224,7 @@ hooks = [
   },
   {
     id = "pyright",
+    priority = 520,
     name = "pyright",
     stages = ["pre-push"],
     entry = "uv run --group=dev -m pyright .",
@@ -210,6 +238,7 @@ hooks = [
   },
   {
     id = "pyright-docs",
+    priority = 540,
     name = "pyright-docs",
     stages = ["pre-push"],
     entry = 'uv run --group=dev doccmd --no-write-to-file --language=python --command="pyright"',
@@ -221,6 +250,7 @@ hooks = [
   },
   {
     id = "pyright-verifytypes",
+    priority = 540,
     name = "pyright-verifytypes",
     stages = ["pre-push"],
     entry = "uv run --group=dev -m pyright --verifytypes mock_response_delay --ignoreexternal",
@@ -231,6 +261,7 @@ hooks = [
   },
   {
     id = "ty",
+    priority = 520,
     name = "ty",
     stages = ["pre-push"],
     entry = "uv run --group=dev ty check",
@@ -244,6 +275,7 @@ hooks = [
   },
   {
     id = "ty-docs",
+    priority = 540,
     name = "ty-docs",
     stages = ["pre-push"],
     entry = 'uv run --group=dev doccmd --no-write-to-file --language=python --command="ty check"',
@@ -256,6 +288,7 @@ hooks = [
   },
   {
     id = "vulture",
+    priority = 520,
     name = "vulture",
     entry = "uv run --group=dev -m vulture .",
     language = "python",
@@ -266,6 +299,7 @@ hooks = [
   },
   {
     id = "vulture-docs",
+    priority = 540,
     name = "vulture docs",
     entry = 'uv run --group=dev doccmd --no-write-to-file --language=python --command="vulture"',
     language = "python",
@@ -276,6 +310,7 @@ hooks = [
   },
   {
     id = "pyroma",
+    priority = 500,
     name = "pyroma",
     entry = "uv run --group=dev -m pyroma --min 10 .",
     language = "python",
@@ -286,6 +321,7 @@ hooks = [
   },
   {
     id = "deptry",
+    priority = 500,
     name = "deptry",
     entry = "uv run --group=dev -m deptry src/",
     language = "python",
@@ -295,6 +331,7 @@ hooks = [
   },
   {
     id = "pylint",
+    priority = 520,
     name = "pylint",
     entry = "uv run --group=dev -m pylint *.py src/ tests/ docs/",
     language = "python",
@@ -304,6 +341,7 @@ hooks = [
   },
   {
     id = "pylint-docs",
+    priority = 540,
     name = "pylint-docs",
     entry = 'uv run --group=dev doccmd --no-write-to-file --language=python --command="pylint"',
     language = "python",
@@ -315,6 +353,7 @@ hooks = [
   },
   {
     id = "ruff-check-fix",
+    priority = 200,
     name = "Ruff check fix",
     entry = "uv run --group=dev -m ruff check --fix",
     language = "python",
@@ -324,6 +363,7 @@ hooks = [
   },
   {
     id = "ruff-check-fix-docs",
+    priority = 210,
     name = "Ruff check fix docs",
     entry = 'uv run --group=dev doccmd --language=python --command="ruff check --fix"',
     language = "python",
@@ -336,6 +376,7 @@ hooks = [
   },
   {
     id = "ruff-format-fix",
+    priority = 220,
     name = "Ruff format",
     entry = "uv run --group=dev -m ruff format",
     language = "python",
@@ -345,6 +386,7 @@ hooks = [
   },
   {
     id = "ruff-format-fix-docs",
+    priority = 230,
     name = "Ruff format docs",
     entry = 'uv run --group=dev doccmd --language=python --no-pad-file --command="ruff format"',
     language = "python",
@@ -357,6 +399,7 @@ hooks = [
   },
   {
     id = "strict-kwargs-fix",
+    priority = 240,
     name = "strict-kwargs",
     entry = "uv run --group=dev strict-kwargs check --fix",
     language = "python",
@@ -367,6 +410,7 @@ hooks = [
   },
   {
     id = "no-defaults",
+    priority = 500,
     name = "no-defaults",
     entry = "uv run --group=dev no-defaults",
     language = "python",
@@ -377,6 +421,7 @@ hooks = [
   },
   {
     id = "vale-sync",
+    priority = 250,
     name = "vale sync",
     entry = "uv run --group=dev vale sync",
     language = "python",
@@ -387,6 +432,7 @@ hooks = [
   },
   {
     id = "snapper",
+    priority = 260,
     name = "snapper",
     entry = "uv run --group=dev snapper --native --max-width 0 --in-place",
     language = "python",
@@ -400,6 +446,7 @@ hooks = [
   },
   {
     id = "vale",
+    priority = 500,
     name = "vale",
     entry = "uv run --group=dev vale",
     language = "python",
@@ -413,6 +460,7 @@ hooks = [
   },
   {
     id = "doc8",
+    priority = 500,
     name = "doc8",
     entry = "uv run --group=dev -m doc8",
     language = "python",
@@ -422,6 +470,7 @@ hooks = [
   },
   {
     id = "interrogate",
+    priority = 500,
     name = "interrogate",
     entry = "uv run --group=dev -m interrogate",
     language = "python",
@@ -431,6 +480,7 @@ hooks = [
   },
   {
     id = "interrogate-docs",
+    priority = 540,
     name = "interrogate docs",
     entry = 'uv run --group=dev doccmd --no-write-to-file --language=python --command="interrogate"',
     language = "python",
@@ -443,6 +493,7 @@ hooks = [
   },
   {
     id = "pyproject-fmt-fix",
+    priority = 270,
     name = "pyproject-fmt",
     entry = "uv run --group=dev pyproject-fmt",
     language = "python",
@@ -452,6 +503,7 @@ hooks = [
   },
   {
     id = "linkcheck",
+    priority = 560,
     name = "linkcheck",
     entry = "uv run --group=dev sphinx-build -M linkcheck docs/source docs/build -W",
     language = "python",
@@ -462,6 +514,7 @@ hooks = [
   },
   {
     id = "spelling",
+    priority = 570,
     name = "spelling",
     entry = "uv run --group=dev sphinx-build -M spelling docs/source docs/build -W",
     language = "python",
@@ -472,6 +525,7 @@ hooks = [
   },
   {
     id = "docs",
+    priority = 550,
     name = "Build Documentation",
     entry = "uv run --group=dev sphinx-build -M html docs/source docs/build -W",
     language = "python",
@@ -481,6 +535,7 @@ hooks = [
   },
   {
     id = "yamlfix",
+    priority = 280,
     name = "yamlfix",
     entry = "uv run --group=dev yamlfix",
     language = "python",
@@ -490,6 +545,7 @@ hooks = [
   },
   {
     id = "zizmor",
+    priority = 500,
     name = "zizmor",
     entry = "uv run --group=dev zizmor --strict-collection .github",
     language = "python",
@@ -500,6 +556,7 @@ hooks = [
   },
   {
     id = "sphinx-lint",
+    priority = 500,
     name = "sphinx-lint",
     entry = "uv run --group=dev sphinx-lint --enable=all --disable=line-too-long",
     language = "python",
@@ -509,6 +566,7 @@ hooks = [
   },
   {
     id = "pyrefly",
+    priority = 520,
     name = "pyrefly",
     stages = ["pre-push"],
     entry = "uv run --group=dev pyrefly check",
@@ -522,6 +580,7 @@ hooks = [
   },
   {
     id = "pyrefly-coverage",
+    priority = 530,
     name = "pyrefly coverage",
     stages = ["pre-push"],
     entry = "uv run --group=dev pyrefly coverage check --strict --fail-under 100",
@@ -535,6 +594,7 @@ hooks = [
   },
   {
     id = "pyrefly-docs",
+    priority = 545,
     name = "pyrefly-docs",
     stages = ["pre-push"],
     entry = 'uv run --group=dev doccmd --no-write-to-file --language=python --command="pyrefly check --config pyproject.toml"',
