@@ -320,7 +320,6 @@ omit-covered-files = true
 ignore = [
     ".git_archival.txt",
     ".prettierrc",
-    ".pydoclint-baseline",
     ".vale.ini",
     ".vscode/*.json",
     "CHANGELOG.md",
