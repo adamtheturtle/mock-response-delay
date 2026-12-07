@@ -112,5 +112,3 @@ rst_prolog = f"""
 .. |github-owner| replace:: adamtheturtle
 .. |github-repository| replace:: mock-response-delay
 """
-
-coverage_modules = ["mock_response_delay"]
