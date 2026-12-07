@@ -105,7 +105,7 @@ dev = [
     # ``sphinxcontrib-towncrier`` renders unreleased news fragments
     # as Markdown in docs/source/unreleased.md during Sphinx builds.
     "sphinxcontrib-towncrier==0.5.0a0",
-    "strict-kwargs==2026.11.14",
+    "strict-kwargs==2026.12.6",
     "sybil==10.2.0",
     "towncrier==26.9.0",
     "ty==0.0.115",
@@ -474,3 +474,14 @@ whitelines = 1
 [tool.no_defaults]
 private_only = true
 per_file_enforcement."tests/**" = "all"
+
+[tool.strict_kwargs]
+# Existing callable contracts retained during the KW003 rollout.
+ignore_definitions = [
+    "src.mock_response_delay.for_httpx.delayed_httpx_handler",
+    "src.mock_response_delay.for_httpx.delayed_httpx_handler.wrapped",
+    "src.mock_response_delay.for_httpx2.delayed_httpx2_handler",
+    "src.mock_response_delay.for_httpx2.delayed_httpx2_handler.wrapped",
+    "src.mock_response_delay.for_requests.delayed_responses_callback",
+    "src.mock_response_delay.for_requests.delayed_responses_callback.wrapped",
+]
