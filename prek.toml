@@ -137,6 +137,17 @@ hooks = [
 repo = "local"
 hooks = [
   {
+    id = "patch-linter",
+    name = "Check tests for patching",
+    entry = "patch-linter",
+    language = "python",
+    language_version = "python3.14",
+    additional_dependencies = ["patch-linter==1.0.0"],
+    types = ["python"],
+    files = { glob = ["tests/**/*.py", "conftest.py"] },
+    stages = ["pre-commit"]
+  },
+  {
     id = "actionlint",
     priority = 500,
     name = "actionlint",
@@ -673,6 +684,21 @@ hooks = [
       "rst"
     ],
     additional_dependencies = ["uv==0.11.7"],
+    groups = ["lint-pre-push"]
+  }
+]
+
+[[repos]]
+repo = "local"
+hooks = [
+  {
+    id = "import-linter",
+    name = "Import Linter",
+    entry = "uv run --locked --group=dev lint-imports --no-cache",
+    language = "system",
+    pass_filenames = false,
+    always_run = true,
+    stages = ["pre-push"],
     groups = ["lint-pre-push"]
   }
 ]

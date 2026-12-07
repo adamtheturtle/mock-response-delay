@@ -67,13 +67,14 @@ dev = [
     "furo==2025.12.19",
     "httpx==0.29.0",
     "httpx2==2.17.0",
+    "import-linter==2.17",
     "interrogate==1.7.0",
     "mypy==2.4.1",
     "mypy-pytest-parametrize==2026.10.5.1",
     "mypy-strict-kwargs==2026.10.19",
     "myst-parser==5.2.0",
     "no-defaults==2026.9.1",
-    "no-tuple-returns==2026.12.6",
+    "no-tuple-returns==2026.12.7",
     "prek==0.6.0",
     "pydocstringformatter==1.0.0",
     "pydocstyle==6.3",
@@ -474,6 +475,35 @@ whitelines = 1
 [tool.no_defaults]
 private_only = true
 per_file_enforcement."tests/**" = "all"
+
+[tool.importlinter]
+root_package = "mock_response_delay"
+include_external_packages = true
+
+[[tool.importlinter.contracts]]
+id = "backend-layers"
+name = "HTTP adapters are independent peers above the delay core"
+type = "layers"
+layers = [
+    "for_httpx | for_httpx2 | for_requests",
+    "_core",
+]
+containers = [
+    "mock_response_delay",
+]
+
+[[tool.importlinter.contracts]]
+id = "transport-free-core"
+name = "The delay core stays independent of HTTP libraries"
+type = "forbidden"
+source_modules = [
+    "mock_response_delay._core",
+]
+forbidden_modules = [
+    "httpx",
+    "httpx2",
+    "requests",
+]
 
 [tool.strict_kwargs]
 require_explicit_parameter_kinds = true
