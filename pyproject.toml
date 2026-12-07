@@ -316,6 +316,7 @@ SPELLING.spelling-store-unknown-words = "no"
 arg-type-hints-in-docstring = false
 check-return-types = false
 check-style-mismatch = true
+check-yield-types = false
 include-stub-files = true
 skip-checking-raises = true
 style = "google"
