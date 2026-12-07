@@ -1,0 +1,3 @@
+src/mock_response_delay/_core.py
+    DOC503: Function `respond_after_delay` exceptions in the "Raises" section in the docstring do not match those in the function body. Raised exceptions in the docstring: ['BaseException']. Raised exceptions in the body: ['make_timeout_error'].
+--------------------
