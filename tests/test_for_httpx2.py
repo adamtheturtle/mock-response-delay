@@ -25,7 +25,7 @@ class _AsyncGet(Protocol):
 _URL = "https://example.com/slow"
 
 
-def _hello(request: httpx2.Request) -> httpx2.Response:
+def _hello(request: httpx2.Request, /) -> httpx2.Response:
     """Answer any request with a greeting."""
     del request
     return httpx2.Response(status_code=HTTPStatus.OK, text="Hello")
@@ -119,7 +119,7 @@ def test_handler_not_called_on_timeout() -> None:
         handler=delayed_httpx2_handler(
             handler=handler,
             delay_seconds=5.0,
-            sleep_fn=lambda _: None,
+            sleep_fn=lambda _, /: None,
         ),
     )
     with (
