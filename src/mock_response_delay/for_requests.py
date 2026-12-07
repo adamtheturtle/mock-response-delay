@@ -58,8 +58,8 @@ def _read_timeout_seconds(*, request: PreparedRequest) -> float | None:
 
 @beartype(conf=BeartypeConf(is_pep484_tower=True))
 def delayed_responses_callback[T](
-    callback: Callable[[PreparedRequest], T],
     *,
+    callback: Callable[[PreparedRequest], T],
     delay_seconds: float,
     sleep_fn: Callable[[float], None] = time.sleep,
 ) -> Callable[[PreparedRequest], T]:
@@ -86,7 +86,7 @@ def delayed_responses_callback[T](
         A ``responses`` callback.
     """
 
-    def wrapped(request: PreparedRequest) -> T:
+    def wrapped(request: PreparedRequest, /) -> T:
         """Respond to a request after the delay.
 
         Args:

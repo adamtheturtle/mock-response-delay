@@ -35,8 +35,8 @@ def _read_timeout_seconds(*, request: httpx2.Request) -> float | None:
 
 @beartype(conf=BeartypeConf(is_pep484_tower=True))
 def delayed_httpx2_handler[T](
-    handler: Callable[[httpx2.Request], T],
     *,
+    handler: Callable[[httpx2.Request], T],
     delay_seconds: float,
     sleep_fn: Callable[[float], None] = time.sleep,
 ) -> Callable[[httpx2.Request], T]:
@@ -62,7 +62,7 @@ def delayed_httpx2_handler[T](
         An ``httpx2`` handler.
     """
 
-    def wrapped(request: httpx2.Request) -> T:
+    def wrapped(request: httpx2.Request, /) -> T:
         """Respond to a request after the delay.
 
         Args:

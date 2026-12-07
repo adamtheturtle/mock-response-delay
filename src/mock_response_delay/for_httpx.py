@@ -35,8 +35,8 @@ def _read_timeout_seconds(*, request: httpx.Request) -> float | None:
 
 @beartype(conf=BeartypeConf(is_pep484_tower=True))
 def delayed_httpx_handler[T](
-    handler: Callable[[httpx.Request], T],
     *,
+    handler: Callable[[httpx.Request], T],
     delay_seconds: float,
     sleep_fn: Callable[[float], None] = time.sleep,
 ) -> Callable[[httpx.Request], T]:
@@ -63,7 +63,7 @@ def delayed_httpx_handler[T](
         An ``httpx`` handler.
     """
 
-    def wrapped(request: httpx.Request) -> T:
+    def wrapped(request: httpx.Request, /) -> T:
         """Respond to a request after the delay.
 
         Args:
