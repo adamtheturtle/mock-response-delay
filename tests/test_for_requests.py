@@ -16,7 +16,7 @@ _URL = "https://example.com/slow"
 _Response = tuple[int, dict[str, str], str]
 
 
-def _hello(request: PreparedRequest) -> _Response:
+def _hello(request: PreparedRequest, /) -> _Response:
     """Answer any request with a greeting."""
     del request
     return (HTTPStatus.OK, {}, "Hello")
@@ -158,7 +158,7 @@ def test_callback_not_called_on_timeout() -> None:
         callback=delayed_responses_callback(
             callback=callback,
             delay_seconds=5.0,
-            sleep_fn=lambda _: None,
+            sleep_fn=lambda _, /: None,
         ),
     )
     with (
@@ -175,7 +175,7 @@ def test_request_not_from_responses() -> None:
     callback = delayed_responses_callback(
         callback=_hello,
         delay_seconds=5.0,
-        sleep_fn=lambda _: None,
+        sleep_fn=lambda _, /: None,
     )
     request = requests.Request(method="GET", url=_URL).prepare()
 
