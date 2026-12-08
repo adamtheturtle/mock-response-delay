@@ -498,25 +498,26 @@ root_package = "mock_response_delay"
 include_external_packages = true
 
 [[tool.importlinter.contracts]]
-id = "backend-layers"
-name = "HTTP adapters are independent peers above the delay core"
-type = "layers"
-layers = [
-    "for_httpx | for_httpx2 | for_requests",
-    "_core",
-]
-containers = [
-    "mock_response_delay",
+id = "independent-adapters"
+name = "HTTP adapters stay independent of each other"
+type = "independence"
+modules = [
+    "mock_response_delay.for_httpx",
+    "mock_response_delay.for_httpx2",
+    "mock_response_delay.for_requests",
 ]
 
 [[tool.importlinter.contracts]]
 id = "transport-free-core"
-name = "The delay core stays independent of HTTP libraries"
+name = "The delay core stays independent of HTTP adapters and libraries"
 type = "forbidden"
 source_modules = [
     "mock_response_delay._core",
 ]
 forbidden_modules = [
+    "mock_response_delay.for_httpx",
+    "mock_response_delay.for_httpx2",
+    "mock_response_delay.for_requests",
     "httpx",
     "httpx2",
     "requests",
