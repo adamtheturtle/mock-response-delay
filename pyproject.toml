@@ -8,7 +8,7 @@ requires = [
 [project]
 name = "mock-response-delay"
 description = "Simulate a slow server, and the client timeout it causes, in HTTP mocks."
-readme = { file = "README.rst", content-type = "text/x-rst" }
+readme = { file = "README.md", content-type = "text/markdown" }
 keywords = [
     "httpx",
     "mock",
@@ -298,7 +298,7 @@ MASTER.load-plugins = [
 MASTER.per-file-ignores = [
     "docs/source/conf.py:invalid-name",
     "docs/source/doccmd_*.py:invalid-name",
-    "doccmd_README_rst_*.py:invalid-name",
+    "doccmd_README_md_*.py:invalid-name",
 ]
 # Pickle collected data for later comparisons.
 MASTER.persistent = true
