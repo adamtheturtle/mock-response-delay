@@ -174,4 +174,4 @@ See the `full documentation <https://adamtheturtle.github.io/mock-response-delay
    :target: https://github.com/adamtheturtle/mock-response-delay/actions
 .. |PyPI| image:: https://badge.fury.io/py/mock-response-delay.svg
     :target: https://badge.fury.io/py/mock-response-delay
-.. |minimum-python-version| replace:: 3.12
+.. |minimum-python-version| replace:: 3.13
