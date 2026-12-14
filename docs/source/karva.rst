@@ -7,5 +7,6 @@ It shares the parser configuration exported by ``conftest.py``.
 
 The existing pytest suite remains required, including its coverage and runtime type checks.
 The Karva command currently validates documentation examples only.
-Each example has a separate result, and examples within a document run in source order with a shared namespace.
+Karva reports each example separately.
+Examples run in source order and can use names defined earlier in the same document.
 Karva reports locations in the generated Python modules.
