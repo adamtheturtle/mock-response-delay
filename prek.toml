@@ -488,7 +488,7 @@ hooks = [
     name = "no-tuple-returns",
     entry = "uv run --group=dev no-tuple-returns",
     language = "python",
-    files = { glob = ["src/**", "conftest.py", "docs/**"] },
+    files = { glob = ["src/**", "karva_docs.py", "docs/**"] },
     types_or = ["python", "pyi"],
     additional_dependencies = ["uv==0.11.7"],
     stages = ["pre-commit"],
@@ -720,12 +720,12 @@ hooks = [
   {
     id = "pydoclint",
     name = "Check Python docstrings",
-    entry = "uv run --group=dev pydoclint src conftest.py docs tests",
+    entry = "uv run --group=dev pydoclint src karva_docs.py docs tests",
     language = "python",
     pass_filenames = false,
     additional_dependencies = ["uv==0.11.7"],
     stages = ["pre-commit"],
-    files = { glob = ["src/**", "prek.toml", ".pre-commit-config.yaml", "pyproject.toml", "conftest.py", "docs/**", "tests/**"] },
+    files = { glob = ["src/**", "prek.toml", ".pre-commit-config.yaml", "pyproject.toml", "karva_docs.py", "docs/**", "tests/**"] },
     groups = ["lint-pre-commit"],
   },
   {
@@ -746,12 +746,12 @@ hooks = [
   {
     id = "fixit",
     name = "Check Python code with Fixit",
-    entry = "uv run --project .github/fixit --locked --isolated fixit lint src conftest.py docs tests",
+    entry = "uv run --project .github/fixit --locked --isolated fixit lint src karva_docs.py docs tests",
     language = "python",
     pass_filenames = false,
     additional_dependencies = ["uv==0.11.7"],
     stages = ["pre-commit"],
-    files = { glob = ["src/**", "pyproject.toml", "prek.toml", ".github/fixit/**", "conftest.py", "docs/**", "tests/**"] },
+    files = { glob = ["src/**", "pyproject.toml", "prek.toml", ".github/fixit/**", "karva_docs.py", "docs/**", "tests/**"] },
     groups = ["lint-pre-commit"],
   },
 ]

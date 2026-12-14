@@ -334,7 +334,6 @@ ignore = [
     ".vscode/*.json",
     "CHANGELOG.md",
     "CODE_OF_CONDUCT.rst",
-    "conftest.py",
     "docs",
     "docs/**",
     "karva_docs.py",
@@ -380,7 +379,6 @@ ignore_names = [
     "pygments_style",
     # pytest configuration
     "pytest_addoption",
-    "pytest_collect_file",
     "pytest_collection_modifyitems",
     "pytest_plugins",
     "rst_prolog",

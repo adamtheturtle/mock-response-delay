@@ -34,7 +34,7 @@ jobs:
           enable-cache: true
           cache-dependency-glob: '**/pyproject.toml'
 
-      - name: Run tests
+      - name: Run unit tests with pytest
         run: |
           uv run --group=dev \
             coverage run -m pytest \

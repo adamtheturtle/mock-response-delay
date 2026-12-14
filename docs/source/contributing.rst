@@ -49,11 +49,16 @@ Run lint tools either by committing, or with:
 Running Tests
 -------------
 
-Run ``pytest``:
+Run unit tests with pytest and documentation examples with Karva:
 
 .. code-block:: console
 
    $ pytest
+   $ python -m karva_docs
+
+Karva runs examples in source order within each document.
+Each result includes the original file and line number.
+Failures also show the generated Python module.
 
 Documentation
 -------------
