@@ -554,7 +554,7 @@ wheels = [
 
 [[package]]
 name = "doccmd"
-version = "2026.9.16.1"
+version = "2026.12.10"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beartype" },
@@ -568,9 +568,9 @@ dependencies = [
     { name = "sybil-extras" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/19/fb/eccce72fadfb1893246d03ce1fea41f002dd6febeaae700dbafbaa8adbf6/doccmd-2026.9.16.1.tar.gz", hash = "sha256:210cdfa64ce1eeae0cb1d2ec9673d0259ce6decdd9dfd4ee11e075f27a0f1209", size = 210110, upload-time = "2026-09-16T23:25:57.753Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/00/a1/574b697db524352dedd9630a2196e96482b0d181439e68a450650f4e7817/doccmd-2026.12.10.tar.gz", hash = "sha256:c240158a2a772d7f9242feeaf15246b9add5050d804ee6763a6ec947a10ee966", size = 263002, upload-time = "2026-12-10T22:09:50.172Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/44/b7/acbda96374385b4b016397731a5e382a7606951a8cb7fb04dc1fb57fd5d4/doccmd-2026.9.16.1-py3-none-any.whl", hash = "sha256:6ad0654a86c298702478554b1f23bf34f85d081f82d8d54a27a448138ac7623e", size = 23038, upload-time = "2026-09-16T23:25:56.469Z" },
+    { url = "https://files.pythonhosted.org/packages/6e/cc/d0cf026a2f7fb3e16f472193fd7389113da4d61cd509ecf38f4fc9c4d41f/doccmd-2026.12.10-py3-none-any.whl", hash = "sha256:9d40b9d88cf6c3114966bfd99345d581c9a463a3f1d99268a5977f5e2cf11565", size = 23780, upload-time = "2026-12-10T22:09:48.452Z" },
 ]
 
 [[package]]
@@ -939,6 +939,26 @@ wheels = [
 ]
 
 [[package]]
+name = "karva"
+version = "0.0.1a13"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/ad/61/4be4e66a8db1b712e6809be8f2f27b6ecd562cc1a78bd1c76ae3762ce290/karva-0.0.1a13.tar.gz", hash = "sha256:b4f7c72a8c51a3df5501c0ee419f0ff33fea6e469baa0e48af908b9af027a229", size = 721160, upload-time = "2026-10-11T18:23:48.585Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/9a/9f/2af98e91a500b2dab01567b192fbda43e9e5d2eda1837a25a351dab27b0c/karva-0.0.1a13-cp310-abi3-macosx_10_12_x86_64.whl", hash = "sha256:eb6b7548b5c099178e3437619af8c1857d1f5c9c7d0b7df0c1ac635919829ef9", size = 6199640, upload-time = "2026-10-11T18:23:24.801Z" },
+    { url = "https://files.pythonhosted.org/packages/af/11/2c3f0a5b2a721cdf32628f8506563143ac5375f543914b0febb56368a7b3/karva-0.0.1a13-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:a352aa6887cd4df87f42b750c46bb3543e1d268e01216639927802bab2ecaad5", size = 5966087, upload-time = "2026-10-11T18:23:26.901Z" },
+    { url = "https://files.pythonhosted.org/packages/a1/61/77b8d03f99984bd05850c4a29aef19cedd1527364d8d5f1a9fc2da0abaa1/karva-0.0.1a13-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:c73810d81ce6f96e9530f8b660b6f963af7012b60823ff4bb392537c5ebfaad3", size = 6136281, upload-time = "2026-10-11T18:23:29.129Z" },
+    { url = "https://files.pythonhosted.org/packages/72/c7/51f4b94fca85c457a25d409e8a4964e6dfdf8d366b26dc4da54b04c50b76/karva-0.0.1a13-cp310-abi3-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:d1c36178fb2c2d4e2a7b308b7d10feb461752dc08643890c60a206738767ee6e", size = 5995893, upload-time = "2026-10-11T18:23:31.064Z" },
+    { url = "https://files.pythonhosted.org/packages/54/22/cce78e40c052be2cef12c3ca26c85530d60ff7427be50ea5a4f1577e9c06/karva-0.0.1a13-cp310-abi3-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:40ff3f1cb7cd92704d756cf82842fef476567078ee8d8592656ad7744d78391b", size = 7123499, upload-time = "2026-10-11T18:23:33.073Z" },
+    { url = "https://files.pythonhosted.org/packages/88/15/f7982c6e6a513885d1b30cd7fea1459c6297faf9072a6a6f4693f47ab85c/karva-0.0.1a13-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:92ad5372d494def224dc07d1fa61f4968ea61dbb4ccacc91b89671e73cf2243c", size = 6559827, upload-time = "2026-10-11T18:23:34.713Z" },
+    { url = "https://files.pythonhosted.org/packages/79/b9/2e2aaf681c4d450881ef44b3f31ab11a5b4f6525180224d05b7235ffd28f/karva-0.0.1a13-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:ca0e2ebcd688fb4923d5d67208f075f5cbb79528eaad2d61793e633e5004e8a6", size = 6312104, upload-time = "2026-10-11T18:23:36.703Z" },
+    { url = "https://files.pythonhosted.org/packages/8c/39/7d77724feb6b5940dc8e3d9c7d3d68c85827379331ee07a51abf711291fd/karva-0.0.1a13-cp310-abi3-musllinux_1_2_armv7l.whl", hash = "sha256:234943f70bb9e4854fcb662f55ee7b10ae9c0d659e081e0ea01b0138f61c80ee", size = 6273940, upload-time = "2026-10-11T18:23:38.955Z" },
+    { url = "https://files.pythonhosted.org/packages/60/29/e2779d3a36d6ea883d3129577f75b12cc31ceff484c7a12b06da41ba8e79/karva-0.0.1a13-cp310-abi3-musllinux_1_2_i686.whl", hash = "sha256:51f265ac3a5f144ce923f396705c4f58399b668563cf953e40fb7de7e3baa3f6", size = 6913849, upload-time = "2026-10-11T18:23:40.938Z" },
+    { url = "https://files.pythonhosted.org/packages/02/0e/d39a2b413320deab965db495e83f49004457a319fbce19723d76bdb58f4a/karva-0.0.1a13-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:a8cef7676df22ecb4b04bdba15f6ac0a2880e9181c62527d9dfd8a72d5e8a1bb", size = 6780327, upload-time = "2026-10-11T18:23:43.125Z" },
+    { url = "https://files.pythonhosted.org/packages/5d/4a/2ef872f166f4676b2c8ead8d64144ae19836b86c63fb6612b16f8013e50a/karva-0.0.1a13-cp310-abi3-win32.whl", hash = "sha256:b523931354197aee856ad1d1cebb04e661fafd9198e6259771584271c1d9520a", size = 5935471, upload-time = "2026-10-11T18:23:44.761Z" },
+    { url = "https://files.pythonhosted.org/packages/1d/cf/425553b0e24214853d26168be074193b918ac3015d048310092083ba3c3f/karva-0.0.1a13-cp310-abi3-win_amd64.whl", hash = "sha256:ea3f0b52cf54833f482e791360c12703bd722ab87fbb4f9548e12c55fe5b8909", size = 6559483, upload-time = "2026-10-11T18:23:46.423Z" },
+]
+
+[[package]]
 name = "librt"
 version = "0.17.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1264,6 +1284,7 @@ dev = [
     { name = "sphinxcontrib-towncrier" },
     { name = "strict-kwargs" },
     { name = "sybil" },
+    { name = "sybil-extras", extra = ["karva"] },
     { name = "towncrier" },
     { name = "ty" },
     { name = "types-requests" },
@@ -1299,7 +1320,7 @@ dev = [
     { name = "deptry", specifier = "==0.25.1" },
     { name = "doc8", specifier = "==2.0.0" },
     { name = "doc8-inline-markup", specifier = "==2026.11.18.3" },
-    { name = "doccmd", specifier = "==2026.9.16.1" },
+    { name = "doccmd", specifier = "==2026.12.10" },
     { name = "furo", specifier = "==2025.12.19" },
     { name = "httpx", specifier = "==0.29.0" },
     { name = "httpx2", specifier = "==2.18.1" },
@@ -1340,6 +1361,7 @@ dev = [
     { name = "sphinxcontrib-towncrier", specifier = "==0.5.0a0" },
     { name = "strict-kwargs", specifier = "==2026.12.7.post4" },
     { name = "sybil", specifier = "==10.2.0" },
+    { name = "sybil-extras", extras = ["karva"], specifier = "==2026.11.23" },
     { name = "towncrier", specifier = "==26.9.0" },
     { name = "ty", specifier = "==1.3.0" },
     { name = "types-requests", specifier = "==2.33.0.20261030" },
@@ -2445,17 +2467,23 @@ wheels = [
 
 [[package]]
 name = "sybil-extras"
-version = "2026.8.16"
+version = "2026.11.23"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beartype" },
     { name = "markdown-it-py" },
     { name = "myst-parser" },
     { name = "sybil" },
+    { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/af/15/2a3b048a6d12e03641b5ce5df69eac13aa3b579542354adca78c0db66480/sybil_extras-2026.8.16.tar.gz", hash = "sha256:79c8dda5d2261b93d7885edbdfb534a0b6ebf3c4f8c8a53d400734a556fd402d", size = 119266, upload-time = "2026-08-16T09:17:42.801Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a4/dc/ed9fd93150c0d79beffbabe326a75d9df20dcf5b88713cbb441d63817bd4/sybil_extras-2026.11.23.tar.gz", hash = "sha256:f815774d360f0a2efba74b2d548b6b2aa893c41ebaf8dbcdc7e72297447e570c", size = 132221, upload-time = "2026-11-23T12:12:43.551Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/43/fb/8f1ebdd721b12be7f1428f820c983f3cbe3ef3e39d9d78240db1b260e3bd/sybil_extras-2026.8.16-py3-none-any.whl", hash = "sha256:9dd08d8a2b24c643170f88bc4d9c15464fc4a3c2829d844d68c1f3f76c3597ce", size = 87648, upload-time = "2026-08-16T09:17:41.183Z" },
+    { url = "https://files.pythonhosted.org/packages/88/45/5b9e10fe3d420596b419395fdcb5c386ca964ea1b1497cd25e4d30169571/sybil_extras-2026.11.23-py3-none-any.whl", hash = "sha256:8a4f52a1b7a67cc3cf9c624b3b23cb3a70b3a7b4c80793bdf666ad508bb20132", size = 92106, upload-time = "2026-11-23T12:12:42.276Z" },
+]
+
+[package.optional-dependencies]
+karva = [
+    { name = "karva" },
 ]
 
 [[package]]

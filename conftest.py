@@ -12,14 +12,14 @@ from sybil.parsers.rest import (
     PythonCodeBlockParser,
 )
 
+sybil = Sybil(
+    parsers=[
+        DocTestParser(optionflags=ELLIPSIS),
+        PythonCodeBlockParser(),
+    ],
+    patterns=["*.rst", "*.py"],
+)
+
 pytest_collect_file: Callable[[Path, pytest.Collector], pytest.File | None] = (
-    _pytest_integration(
-        Sybil(
-            parsers=[
-                DocTestParser(optionflags=ELLIPSIS),
-                PythonCodeBlockParser(),
-            ],
-            patterns=["*.rst", "*.py"],
-        )
-    )
+    _pytest_integration(sybil)
 )
