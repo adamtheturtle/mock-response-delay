@@ -10,6 +10,8 @@ from sybil import Sybil
 from sybil.parsers.rest import DocTestParser, PythonCodeBlockParser
 from sybil_extras.integrations.karva import generate_karva_tests
 
+__all__ = ["sybil"]
+
 sybil = Sybil(
     parsers=[
         DocTestParser(optionflags=ELLIPSIS),
