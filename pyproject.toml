@@ -86,7 +86,7 @@ dev = [
     "pyroma==5.0.1",
     "pytest==9.2.0",
     "pytest-beartype==0.3.0",
-    "pytest-fail-on-skip==2026.12.16",
+    "pytest-fail-on-skip==2026.12.16.1",
     "requests==2.34.2",
     "responses==0.26.3",
     "respx==0.23.1",
@@ -440,7 +440,6 @@ addopts = [
 beartype_packages = [ "mock_response_delay" ]
 beartype_test_fixtures = true
 beartype_tests = true
-fail_on_skip = [ "." ]
 log_cli = true
 xfail_strict = true
 
